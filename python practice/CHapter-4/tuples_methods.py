@@ -1,0 +1,10 @@
+swaroop = []
+f1 = input("enter swaroop name ")
+swaroop.append(f1)
+f2 = input("enter swaroop name ")
+swaroop.append(f2)
+f3 = input("enter swaroop name ")
+swaroop.append(f3)
+f4 = input("enter swaroop name ")
+swaroop.append(f4)
+print(swaroop)
